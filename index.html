@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FahioMachinery - Your Fabric, Our Design</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <h1>FahioMachinery</h1>
+      <p>Your Fabric, Our Design</p>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#catalog">Catalog</a>
+      <a href="#accessories">Accessories</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h2>Tailored Fashion, Powered by You</h2>
+    <p>Browse our curated catalog, send your fabric, and let local artisans bring your dream outfit to life.</p>
+    <button onclick="exploreCatalog()">Explore Catalog</button>
+  </section>
+
+  <!-- Catalog Section -->
+  <section id="catalog" class="catalog">
+    <h2>Our Catalog</h2>
+    <p>Exclusive outfits designed by our team. Pick a style and send us your fabric!</p>
+
+    <!-- Category Buttons -->
+    <div class="categories">
+      <button class="category-btn" data-category="all">All</button>
+      <button class="category-btn" data-category="evening">Evening Wear</button>
+      <button class="category-btn" data-category="casual">Casual</button>
+      <button class="category-btn" data-category="office">Office</button>
+    </div>
+
+    <!-- Catalog Carousel -->
+    <div class="carousel-wrapper">
+      <button class="carousel-arrow left">&#10094;</button>
+      <div class="carousel catalog-carousel">
+        <div class="item" data-outfit="Elegant Evening Gown" data-category="evening" data-images='["https://images.unsplash.com/photo-1593032465170-1d89f90578c3?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400","https://images.unsplash.com/photo-1593032465170-1d89f90578c3?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400"]' data-description="Perfect for special occasions with timeless style.">
+          <img src="https://images.unsplash.com/photo-1593032465170-1d89f90578c3?crop=entropy&cs=tinysrgb&fit=max&h=200&w=200" alt="Elegant Evening Gown">
+          <h3>Elegant Evening Gown</h3>
+          <p>Perfect for special occasions with timeless style.</p>
+          <button class="waitlist-btn">Add to Waitlist</button>
+        </div>
+
+        <div class="item" data-outfit="Chic Casual Kurti" data-category="casual" data-images='["https://images.unsplash.com/photo-1618354694512-1c5e7a6450b1?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400"]' data-description="Light, breezy, and ideal for everyday comfort.">
+          <img src="https://images.unsplash.com/photo-1618354694512-1c5e7a6450b1?crop=entropy&cs=tinysrgb&fit=max&h=200&w=200" alt="Chic Casual Kurti">
+          <h3>Chic Casual Kurti</h3>
+          <p>Light, breezy, and ideal for everyday comfort.</p>
+          <button class="waitlist-btn">Add to Waitlist</button>
+        </div>
+
+        <div class="item" data-outfit="Modern Office Wear" data-category="office" data-images='["https://images.unsplash.com/photo-1562157877-818bc0726c5d?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400"]' data-description="Professional cuts with a fashionable twist.">
+          <img src="https://images.unsplash.com/photo-1562157877-818bc0726c5d?crop=entropy&cs=tinysrgb&fit=max&h=200&w=200" alt="Modern Office Wear">
+          <h3>Modern Office Wear</h3>
+          <p>Professional cuts with a fashionable twist.</p>
+          <button class="waitlist-btn">Add to Waitlist</button>
+        </div>
+      </div>
+      <button class="carousel-arrow right">&#10095;</button>
+    </div>
+
+    <p class="fabric-instructions">
+      <strong>Instructions:</strong> After selecting your outfit, please send us your fabric via courier or pickup. Include your name & email.
+    </p>
+  </section>
+
+  <!-- Accessories Section -->
+  <section id="accessories" class="catalog">
+    <h2>Our Accessories</h2>
+    <p>Complement your outfits with curated accessories!</p>
+
+    <!-- Accessory Filters -->
+    <div class="categories">
+      <button class="accessory-btn" data-category="all">All</button>
+      <button class="accessory-btn" data-category="bag">Bags</button>
+      <button class="accessory-btn" data-category="jewelry">Jewelry</button>
+      <button class="accessory-btn" data-category="shoes">Shoes</button>
+    </div>
+
+    <div class="carousel-wrapper">
+      <button class="carousel-arrow left">&#10094;</button>
+      <div class="carousel accessories-carousel">
+        <div class="item" data-outfit="Stylish Handbag" data-category="bag" data-images='["https://images.unsplash.com/photo-1585386959984-a4155222b3f4?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400"]' data-description="Trendy handbag for everyday use.">
+          <img src="https://images.unsplash.com/photo-1585386959984-a4155222b3f4?crop=entropy&cs=tinysrgb&fit=max&h=200&w=200" alt="Stylish Handbag">
+          <h3>Stylish Handbag</h3>
+          <button class="waitlist-btn">Add to Waitlist</button>
+        </div>
+
+        <div class="item" data-outfit="Elegant Necklace" data-category="jewelry" data-images='["https://images.unsplash.com/photo-1600181956324-23b01932e87d?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400"]' data-description="Elegant piece for special occasions.">
+          <img src="https://images.unsplash.com/photo-1600181956324-23b01932e87d?crop=entropy&cs=tinysrgb&fit=max&h=200&w=200" alt="Elegant Necklace">
+          <h3>Elegant Necklace</h3>
+          <button class="waitlist-btn">Add to Waitlist</button>
+        </div>
+
+        <div class="item" data-outfit="Classic Heels" data-category="shoes" data-images='["https://images.unsplash.com/photo-1618354693662-8ecf7b7a0c7e?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400"]' data-description="Comfortable and stylish heels.">
+          <img src="https://images.unsplash.com/photo-1618354693662-8ecf7b7a0c7e?crop=entropy&cs=tinysrgb&fit=max&h=200&w=200" alt="Classic Heels">
+          <h3>Classic Heels</h3>
+          <button class="waitlist-btn">Add to Waitlist</button>
+        </div>
+      </div>
+      <button class="carousel-arrow right">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works" class="how-it-works">
+    <h2>How It Works</h2>
+    <ol>
+      <li>Browse our designs and select your outfit.</li>
+      <li>Send us your fabric via courier/pickup partner.</li>
+      <li>Our partnered tailors stitch the outfit to perfection.</li>
+      <li>We deliver your finished outfit to your doorstep.</li>
+    </ol>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you!</p>
+    <ul>
+      <li>Email: <a href="mailto:fahiomachinery@gmail.com">fahiomachinery@gmail.com</a></li>
+      <li>Instagram: <a href="https://instagram.com/fahiomachinery" target="_blank">@fahiomachinery</a></li>
+    </ul>
+
+    <h3>Join Our Waitlist</h3>
+    <form id="waitlist-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="text" name="fabric" placeholder="Fabric Type" required>
+      <input type="text" name="outfit" placeholder="Preferred Outfit" required>
+      <button type="submit">Join Waitlist</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 FahioMachinery. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
